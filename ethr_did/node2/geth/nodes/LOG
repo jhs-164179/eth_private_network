@@ -1,0 +1,9 @@
+=============== Jul 28, 2025 (KST) ===============
+22:16:44.142768 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+22:16:44.154992 db@open opening
+22:16:44.157425 version@stat F·[] S·0B[] Sc·[]
+22:16:44.161605 db@janitor F·2 G·0
+22:16:44.161764 db@open done T·6.706111ms
+=============== Jul 29, 2025 (KST) ===============
+03:01:59.884900 db@close closing
+03:01:59.885363 db@close done T·463.004µs

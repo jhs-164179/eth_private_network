@@ -1,0 +1,24 @@
+{
+  "name": "ethr_did",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "did-jwt": "^8.0.17",
+    "did-resolver": "^4.1.0",
+    "ethereumjs-wallet": "^1.0.2",
+    "ethers": "^6.15.0",
+    "ethr-did": "^3.0.38",
+    "ethr-did-resolver": "^11.0.4",
+    "express": "^5.1.0",
+    "hardhat": "^2.26.1",
+    "solc": "^0.8.30",
+    "web3": "^4.16.0"
+  }
+}
